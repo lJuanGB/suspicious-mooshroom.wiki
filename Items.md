@@ -36,4 +36,4 @@ Are you missing a specific effect in your collection? Did the admins of the serv
 | Floating Fungous Solution      | Levitation      |
 | Pickled Fungous Solution       | Dolphin's Grace |
 
-**Disclaimer: ** The data shown on this page is based on the default configuration of the plugin. Server owners can change many aspects of the plugin, including the name of the items.
+**Disclaimer:** The data shown on this page is based on the default configuration of the plugin. Server owners can change many aspects of the plugin, including the name of the items.
