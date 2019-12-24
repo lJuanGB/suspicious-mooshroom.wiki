@@ -6,5 +6,9 @@ Welcome to Suspicious Mooshrooms Wiki! Doesn't matter if you are a player lookin
 
 ## For players
 * [Getting Started](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Getting-Started)
+* [Effects](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Effects)
+* [Breeding](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Breeding)
 * [Items](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Items)
 ## For Server Owners
+* [Balancing the game](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Game-Balance)
+* [Default config.yml](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Default-config)
