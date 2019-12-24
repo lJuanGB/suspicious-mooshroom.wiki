@@ -6,4 +6,5 @@ Welcome to Suspicious Mooshrooms Wiki! Doesn't matter if you are a player lookin
 
 ## For players
 * [Getting Started](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Getting-Started)
+* [Items](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Items)
 ## For Server Owners
