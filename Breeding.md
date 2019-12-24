@@ -25,7 +25,7 @@ A mooshroom that has Speed II for 1 minute and a half (base duration 1 minute an
 ### Further downgrading
 To make obtaining powerful mooshrooms harder, as the total number of effects on a baby gets higher, it has a higher chance of suffering random downgrades apart from the ones that will limit it to a maximum of 10 points.
 
-The effects will be downgraded a maximum of 4 times. 
+The effects will be downgraded a maximum of 4 times. The chance of each effect being removed is written in the following table:
 
 | Starting Points | Chance 1st | Chance 2nd | Chance 3rd | Chance 4rd |
 |-----------------|------------|------------|------------|------------|
