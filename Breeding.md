@@ -17,7 +17,7 @@ A downgrade means a random effect will become less strong. If the randomly chose
 ### Determining when a mooshroom is too powerful
 To evaluate when a mooshroom is too powerful, a numeric value is assigned to each of its effects, and then these values are added. If the resulting number is above 10, then random downgrades will occur until the value reaches 10 or lower. Additionally, effects level and duration may be capped, at the discretion of the server owner. The formula to compute the numeric value of an effect is:
 
-> n = 2^(level - 1) * duration
+`n = 2^(level - 1) * duration`
 
 where level is the level of the effect and duration is how many times the base duration is multiplied for the total duration of the effect. For example, an effect with level III and duration 3 minutes (where the base duration is 1 minute and a half) will have a numeric value of 2^(3 - 1)*2 = 8.
 A mooshroom that has Speed II for 1 minute and a half (base duration 1 minute and a half) and regeneration III for 40 seconds (base duration 20 seconds) will have a total numeric value of 2^(2 - 1)*1 + 2^(3-1)*2 = 2 + 8 = 10.
