@@ -1,4 +1,5 @@
 **Intended for server admins**
+
 As a server owner you have several design choices that you can make either through the config or by making different resources available to players or not. In this page, you can get advice on how to fine-tune the plugin for your server. Have in mind that the plugin is still plug-and-play, and the default values have been considered for balanced gameplay, so you are free to leave these values as they are, and then perfect them as the game evolves in your server.
 
 ### Downgrading
