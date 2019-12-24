@@ -10,7 +10,7 @@ Mooshrooms are quite rare in normal minecraft worlds, but with this plugin there
 
 * **Making them yourself:** If you don't want to go through the trouble of finding a mushroom island, you can throw a potion of weakness to a cow and then feed it some mushroom stew to instantly turn them into mooshrooms! By default only 20% of the converted mooshrooms will be brown and will have an effect, while the rest will be red with no effect and will only give regular mushroom stew.
 
-* **Not with spawners!:** You may be thinking of using a mooshroom spawner to get as many mooshrooms with effects as you want, but sadly this doesn't work. You can, however, use some of the plugin's [items](-) to turn regular old mooshroom into mooshroom with effects.
+* **Not with spawners!:** You may be thinking of using a mooshroom spawner to get as many mooshrooms with effects as you want, but sadly this doesn't work. You can, however, use some of the plugin's [items](https://github.com/lJuanGB/suspicious-mooshroom/wiki/Items) to turn regular old mooshroom into mooshroom with effects.
 
 ### Taking care of your mooshrooms
 Now that you hopefully have some mooshrooms with effects, you may have noticed that after milking them for the first time you will not be able to do it again! There are two restrictions preventing you from infinitely milking your cows with effects:
